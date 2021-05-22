@@ -7,7 +7,7 @@ Each of the views can be seen below:
   - [Class Diagram](Class)
 
 - **Development View**
-  - [Component Diagram](https://github.com/faisal2754/SDP-Data-Labelling/blob/main/diagrams/Development/Component.png)
+  - [Component Diagram](Component)
 
 - **Process View**
   - [Activity Diagram](Activity)
