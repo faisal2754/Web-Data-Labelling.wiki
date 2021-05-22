@@ -9,3 +9,6 @@ to uploading the images, the client is required to attach a “fee” they are w
 completion of the task. A potential labeller must then be able to select which tasks they want to
 work on based on the set of images provided and the specified remuneration. This system should
 also include a rating for each labeller based on the quality of their labelling skills.
+
+# Enter: label.ml
+View the in-progress site [here](https://data-labelling2.herokuapp.com/)
