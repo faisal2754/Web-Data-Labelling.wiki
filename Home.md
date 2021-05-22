@@ -12,3 +12,6 @@ also include a rating for each labeller based on the quality of their labelling 
 
 # Enter: label.ml
 View the in-progress site [here](https://data-labelling2.herokuapp.com/)
+
+# Interested in Documentation?
+bruh
