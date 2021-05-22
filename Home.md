@@ -1,6 +1,6 @@
 # Problem Description
 
-The problem of unlabelled data is big issues in machine learning. With an increase in the availability
+The problem of unlabelled data is a big issue in machine learning. With an increase in the availability
 of clean data we are able to train more accurate models for better performance and broaden the
 variety of machine learning problems attempted. There is a lot of data on the internet that is not
 labelled and it is a tedious job which most people do not like to do. In this project, you will design an
