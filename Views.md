@@ -11,7 +11,7 @@ Each of the views can be seen below:
 
 - **Process View**
   - [Activity Diagram](Activity)
-  - [Sequence](Sequence)
+  - [Sequence Diagram](Sequence)
 
 - **Physical View**
   - [Deployment Diagram](Deployment)
