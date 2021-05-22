@@ -1,4 +1,3 @@
-# Welcome to the SDP-Data-Labelling wiki!
 The problem of unlabelled data is big issues in machine learning. With an increase in the availability
 of clean data we are able to train more accurate models for better performance and broaden the
 variety of machine learning problems attempted. There is a lot of data on the internet that is not
