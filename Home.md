@@ -14,4 +14,4 @@ also include a rating for each labeller based on the quality of their labelling 
 View the in-progress site [here](https://data-labelling2.herokuapp.com/)
 
 # Interested in Documentation?
-[Check it here!]([[Views]])
+[Check it here!](Views)
