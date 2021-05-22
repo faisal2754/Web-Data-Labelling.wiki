@@ -1,0 +1,1 @@
+![pic](https://github.com/faisal2754/SDP-Data-Labelling/blob/main/diagrams/Physical/Deployment/Deployment.png)
