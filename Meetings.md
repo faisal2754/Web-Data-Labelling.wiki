@@ -2,7 +2,7 @@ Following the agile methodology, Scrum, this project is being maintained with it
 
 Each of the Sprints can be seen below:
 
-- [Sprint 1](Sprint One)
+[Sprint 1](Sprint One)
 
 - **Sprint 2**
   - 
