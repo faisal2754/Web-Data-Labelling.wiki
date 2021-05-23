@@ -15,4 +15,4 @@ View the in-progress site [here](https://data-labelling2.herokuapp.com/)
 
 # Interested in Documentation?
 - [Our Views](Views)
-- [Scrum Meeting Log]()
+- [Scrum Meeting Log](Meetings)
