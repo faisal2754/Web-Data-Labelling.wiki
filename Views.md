@@ -1,4 +1,4 @@
-Following the agile methodology, Scrum, the project is being maintained along with its respective views. These views each represent parts of the application, presenting their implementation. This allows the developers to be mindful of the application's development as they proceed, in order to make maximise the application's functionality, usability, reliability, performance and supportability.
+Following the agile methodology, Scrum, the project is being maintained along with its respective views. These views each represent parts of the application, visualising their implementation. This allows the developers to be mindful of the application's development as they proceed, in order to make maximise the application's functionality, usability, reliability, performance and supportability.
 
 Each of the views can be seen below:
 
