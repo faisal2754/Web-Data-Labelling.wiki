@@ -2,7 +2,7 @@
 ![pic](https://github.com/faisal2754/SDP-Data-Labelling/blob/main/diagrams/Process/Sequence/register.png)
 
 # Login 
-Bruh. Waiting on Tristan
+![pic](https://github.com/faisal2754/SDP-Data-Labelling/blob/main/diagrams/Process/Sequence/login.png)
 
 # Create Job
 ![pic](https://github.com/faisal2754/SDP-Data-Labelling/blob/main/diagrams/Process/Sequence/create-job.png)
