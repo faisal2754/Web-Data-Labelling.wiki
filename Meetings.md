@@ -2,8 +2,8 @@ Following the agile methodology, Scrum, this project is being maintained with it
 
 Each of the Sprints can be seen below:
 
-- [Sprint 1](Sprint One)
+- [Sprint 1](Sprint%20One)
 
-- [Sprint 2](Sprint Two)
+- [Sprint 2](Sprint%20Two)
 
-- [Sprint 3](Sprint Three)
+- [Sprint 3](Sprint%20Three)
