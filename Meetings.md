@@ -7,3 +7,5 @@ Each of the Sprints can be seen below:
 - [Sprint 2](Sprint%20Two)
 
 - [Sprint 3](Sprint%20Three)
+
+- [Sprint 4](Sprint%20Four)
