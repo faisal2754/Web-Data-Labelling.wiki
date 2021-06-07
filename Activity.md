@@ -12,3 +12,6 @@
 
 # Edit Profile
 ![pic](https://github.com/faisal2754/SDP-Data-Labelling/blob/main/diagrams/Process/Activity/Edit%20Profile.png)
+
+# Label Job
+![pic](https://github.com/faisal2754/SDP-Data-Labelling/blob/main/diagrams/Process/Activity/Label-Job.png)
